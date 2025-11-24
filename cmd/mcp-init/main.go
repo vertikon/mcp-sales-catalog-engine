@@ -6,9 +6,9 @@ import (
 	"os"
 
 	"github.com/spf13/cobra"
-	"github.com/vertikon/mcp-hulk/cmd/mcp-init/internal/config"
-	"github.com/vertikon/mcp-hulk/cmd/mcp-init/internal/processor"
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-sales-catalog-engine/cmd/mcp-init/internal/config"
+	"github.com/vertikon/mcp-sales-catalog-engine/cmd/mcp-init/internal/processor"
+	"github.com/vertikon/mcp-sales-catalog-engine/pkg/logger"
 	"go.uber.org/zap"
 )
 
